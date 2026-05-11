@@ -1,0 +1,982 @@
+[22:36:50] ======================================================================
+[22:36:50] BOT TELEFONOS (s3270 - Linux/Docker)
+[22:36:50] ======================================================================
+[22:36:51] Conectando a 192.168.5.25:992...
+[22:36:54] Conectado al mainframe
+[22:36:54]   --- PANTALLA [CONEXION_INICIAL] ---
+[22:36:54]    1| Inicio de Sesi?
+[22:36:54]    2| Sistema:   S10C78C2    Subsistema:   QINTER2           Pantalla: QPADEV004J
+[22:36:54]    3| Usuario . . . .
+[22:36:54]    4| Contrase? . .
+[22:36:54]    5| 
+[22:36:54]    6| 
+[22:36:54]    7| 
+[22:36:54]    8| 
+[22:36:54]    9| 
+[22:36:54]   10| 
+[22:36:54]   11| 
+[22:36:54]   12| 
+[22:36:54]   13| 
+[22:36:54]   14| 
+[22:36:54]   15| 
+[22:36:54]   16| 
+[22:36:54]   17| 
+[22:36:54]   18| 
+[22:36:54]   19| Este sistema  es  s?  para  prop?tos autorizados  por  TELMEX COLOMBIA S.A. El p
+[22:36:54]   20| ropietario   del   usuario  es  responsable del uso  y  de  las  operacioneso tr
+[22:36:54]   21| ansacciones que se realicen en el sistema con el mismo.   Si  a?no cuentacon  un
+[22:36:54]   22| usuario  para  el  cumplimiento de sus labores solic?elo ante  su jefeinmediat
+[22:36:54]   23| o       de      conformidad      con    el  procedimiento   establecido
+[22:36:54]   24| (C) COPYRIGHT IBM CORP. 1980, 2018.
+[22:36:54]   25| 
+[22:36:54]   26| 
+[22:36:54]   27| 
+[22:36:54]   28| 
+[22:36:54]   29| 
+[22:36:54]   30| 
+[22:36:54]   31| 
+[22:36:54]   32| 
+[22:36:54]   33| 
+[22:36:54]   34| 
+[22:36:54]   35| 
+[22:36:54]   36| 
+[22:36:54]   37| 
+[22:36:54]   38| 
+[22:36:54]   39| 
+[22:36:54]   40| 
+[22:36:54]   41| 
+[22:36:54]   42| 
+[22:36:54]   43| 
+[22:36:54]   --- FIN PANTALLA ---
+[22:36:54] 
+=== P1: LOGIN ===
+[22:36:54] -> Enter Login -> P2 o P3
+[22:36:54]   s3270 resp [Enter()]: U U U C(192.168.5.25) C 4 43 80 3 36 0x0 -
+ok
+[22:36:55]   Monitoreando errores en L24 durante 3s...
+[22:36:58]   No se detectaron errores
+[22:36:58]   Pantalla cambio
+[22:36:58]   Enter Login -> P2 o P3 - OK
+[22:36:58]   --- PANTALLA [Enter Login -> P2 o P3] ---
+[22:36:58]    1| Informaci?de inicio de sesi?[0m
+[22:36:58]    2| Sistema:   S10C78C2
+[22:36:58]    3| Inicio de sesi?anterior  . . . . . . . . :   19/03/26  17:11:42
+[22:36:58]    4| 
+[22:36:58]    5| 
+[22:36:58]    6| 
+[22:36:58]    7| 
+[22:36:58]    8| 
+[22:36:58]    9| 
+[22:36:58]   10| 
+[22:36:58]   11| 
+[22:36:58]   12| 
+[22:36:58]   13| 
+[22:36:58]   14| 
+[22:36:58]   15| 
+[22:36:58]   16| 
+[22:36:58]   17| 
+[22:36:58]   18| 
+[22:36:58]   19| 
+[22:36:58]   20| 
+[22:36:58]   21| Pulse Intro para continuar.
+[22:36:58]   22| 
+[22:36:58]   23| F3=Salir de petici?de inicio de sesi?  F9=Cambiar contrase?
+[22:36:58]   24| (C) COPYRIGHT IBM CORP. 1980, 2018.
+[22:36:58]   25| 
+[22:36:58]   26| 
+[22:36:58]   27| 
+[22:36:58]   28| 
+[22:36:58]   29| 
+[22:36:58]   30| 
+[22:36:58]   31| 
+[22:36:58]   32| 
+[22:36:58]   33| 
+[22:36:58]   34| 
+[22:36:58]   35| 
+[22:36:58]   36| 
+[22:36:58]   37| 
+[22:36:58]   38| 
+[22:36:58]   39| 
+[22:36:58]   40| 
+[22:36:58]   41| 
+[22:36:58]   42| 
+[22:36:58]   43| 
+[22:36:58]   --- FIN PANTALLA ---
+[22:36:58]   Pantalla tras login: P2_INFO
+[22:36:58] 
+=== P2: INFO SESION ===
+[22:36:58] -> Enter Info -> P3
+[22:36:58]   s3270 resp [Enter()]: U U U C(192.168.5.25) C 4 43 80 0 0 0x0 -
+ok
+[22:36:58]   Monitoreando errores en L24 durante 2s...
+[22:37:00]   No se detectaron errores
+[22:37:00]   Pantalla cambio
+[22:37:00]   Enter Info -> P3 - OK
+[22:37:00]   --- PANTALLA [Enter Info -> P3] ---
+[22:37:00]    1| SCABLE          Menu Principal Sistema de Administracion Cable   RR Enterprises
+[22:37:00]    2| 
+[22:37:00]    3| Seleccione una de las siguientes opciones:
+[22:37:00]    4| 
+[22:37:00]    5| 1. Busqueda o Consulta del Suscriptor o la Casa
+[22:37:00]    6| 2. Mantenimiento de Archivos
+[22:37:00]    7| 3. Recibos de Caja, Ajustes de Caja y Depositos de Seguridad
+[22:37:00]    8| 4. Ordenes de Trabajo y Llamadas de Servicio
+[22:37:00]    9| 5. Reportes                              15. Addressable
+[22:37:00]   10| 6. Control de Inventario de Equipos      16. Telefon?
+[22:37:00]   11| 7. Parametros del Sistema                17. PQR
+[22:37:00]   12| 8. Fin de Dia
+[22:37:00]   13| 9. Fin de Mes
+[22:37:00]   14| 10. Fin de A?o
+[22:37:00]   15| 11. Miscelaneos
+[22:37:00]   16| 12. Co-Op Membership
+[22:37:00]   17| 13. TeleMercadeo
+[22:37:00]   18| 14. Utilidades PPV                        90. Finalizar Sesi?
+[22:37:00]   19| Selecci?o mandato
+[22:37:00]   20| ===>
+[22:37:00]   21| 
+[22:37:00]   22| F3=Salir  F4=Solicitud   F9=Recuperar  F12=Cancelar
+[22:37:00]   23| 
+[22:37:00]   24| 
+[22:37:00]   25| 
+[22:37:00]   26| 
+[22:37:00]   27| 
+[22:37:00]   28| 
+[22:37:00]   29| 
+[22:37:00]   30| 
+[22:37:00]   31| 
+[22:37:00]   32| 
+[22:37:00]   33| 
+[22:37:00]   34| 
+[22:37:00]   35| 
+[22:37:00]   36| 
+[22:37:00]   37| 
+[22:37:00]   38| 
+[22:37:00]   39| 
+[22:37:00]   40| 
+[22:37:00]   41| 
+[22:37:00]   42| 
+[22:37:00]   43| 
+[22:37:00]   --- FIN PANTALLA ---
+[22:37:00] 
+=== P3: MENU PRINCIPAL -> P4 ===
+[22:37:01] -> Enter Menu (1) -> P4
+[22:37:01]   s3270 resp [Enter()]: U U U C(192.168.5.25) C 4 43 80 19 7 0x0 -
+ok
+[22:37:02]   Monitoreando errores en L24 durante 2s...
+[22:37:04]   No se detectaron errores
+[22:37:04]   Pantalla cambio
+[22:37:04]   Enter Menu (1) -> P4 - OK
+[22:37:04]   --- PANTALLA [Enter Menu (1) -> P4] ---
+[22:37:04]    1| CTS000        BUSQUEDA Y CONSULTA DE SUSCRIPTORES Y DE UNIDADES
+[22:37:04]    2| Nom :
+[22:37:04]    3| Nombre               :
+[22:37:04]    4| Apellido(s)          :
+[22:37:04]    5| 
+[22:37:04]    6| 
+[22:37:04]    7| 
+[22:37:04]    8| Direccion:
+[22:37:04]    9| Numero               :
+[22:37:04]   10| Calle                :
+[22:37:04]   11| No. Apartamento      :
+[22:37:04]   12| Codigo Comunidad     :
+[22:37:04]   13| Codigo Division      :
+[22:37:04]   14| Codigo Postal        :
+[22:37:04]   15| Etiqueta de la unidad:                                              N
+[22:37:04]   16| Nombre del Conyugue  :
+[22:37:04]   17| Equipo Inventario    :
+[22:37:04]   18| Telefono             :
+[22:37:04]   19| Cuenta del Suscriptor:
+[22:37:04]   20| F12=Ult.Cta  F4=Calendar
+[22:37:04]   21| F2=NotasMisc F5=Calles                 F7=Cuenta    F8=BusNombre F9=Direccion
+[22:37:04]   22| F10=BuUnidad              F13=Equipos  F14=BusTelef F15=BuEtique F16=BuConyug
+[22:37:04]   23| F17=NotasCom                           F20=Tarifa   F21=BuAdicio F22=Borra
+[22:37:04]   24| 
+[22:37:04]   25| 
+[22:37:04]   26| 
+[22:37:04]   27| 
+[22:37:04]   28| 
+[22:37:04]   29| 
+[22:37:04]   30| 
+[22:37:04]   31| 
+[22:37:04]   32| 
+[22:37:04]   33| 
+[22:37:04]   34| 
+[22:37:04]   35| 
+[22:37:04]   36| 
+[22:37:04]   37| 
+[22:37:04]   38| 
+[22:37:04]   39| 
+[22:37:04]   40| 
+[22:37:04]   41| 
+[22:37:04]   42| 
+[22:37:04]   43| 
+[22:37:04]   --- FIN PANTALLA ---
+[22:37:04]   En P4 (Busqueda) - Listo para consultas
+[22:37:04] 
+=== TEST: BUSQUEDA POR CUENTA ===
+[22:37:05]   --- PANTALLA [P4_CON_CUENTA] ---
+[22:37:05]    1| CTS000        BUSQUEDA Y CONSULTA DE SUSCRIPTORES Y DE UNIDADES
+[22:37:05]    2| Nom :
+[22:37:05]    3| Nombre               :
+[22:37:05]    4| Apellido(s)          :
+[22:37:05]    5| 
+[22:37:05]    6| 
+[22:37:05]    7| 
+[22:37:05]    8| Direccion:
+[22:37:05]    9| Numero               :
+[22:37:05]   10| Calle                :
+[22:37:05]   11| No. Apartamento      :
+[22:37:05]   12| Codigo Comunidad     :
+[22:37:05]   13| Codigo Division      :
+[22:37:05]   14| Codigo Postal        :
+[22:37:05]   15| Etiqueta de la unidad:                                              N
+[22:37:05]   16| Nombre del Conyugue  :
+[22:37:05]   17| Equipo Inventario    :
+[22:37:05]   18| Telefono             :
+[22:37:05]   19| Cuenta del Suscriptor:  34670181
+[22:37:05]   20| F12=Ult.Cta  F4=Calendar
+[22:37:05]   21| F2=NotasMisc F5=Calles                 F7=Cuenta    F8=BusNombre F9=Direccion
+[22:37:05]   22| F10=BuUnidad              F13=Equipos  F14=BusTelef F15=BuEtique F16=BuConyug
+[22:37:05]   23| F17=NotasCom                           F20=Tarifa   F21=BuAdicio F22=Borra
+[22:37:05]   24| 
+[22:37:05]   25| 
+[22:37:05]   26| 
+[22:37:05]   27| 
+[22:37:05]   28| 
+[22:37:05]   29| 
+[22:37:05]   30| 
+[22:37:05]   31| 
+[22:37:05]   32| 
+[22:37:05]   33| 
+[22:37:05]   34| 
+[22:37:05]   35| 
+[22:37:05]   36| 
+[22:37:05]   37| 
+[22:37:05]   38| 
+[22:37:05]   39| 
+[22:37:05]   40| 
+[22:37:05]   41| 
+[22:37:05]   42| 
+[22:37:05]   43| 
+[22:37:05]   --- FIN PANTALLA ---
+[22:37:05] -> PF(7) (F7=Cuenta) -> P5
+[22:37:05]   PF(7) resp: U U U C(192.168.5.25) C 4 43 80 18 34 0x0 -
+ok
+[22:37:07]   Pantalla tras PF(7): P5_CONSULTA_SUS
+[22:37:07]   --- PANTALLA [P5] ---
+[22:37:07]    1| CTS000-16-1              CONSULTA DE SUSCRIPTORES
+[22:37:07]    2| CLAUSULA DE PERMAN                                   ?: 34670181
+[22:37:07]    3| 1310 LUZ ANGELA GALINDO LEVA                                     ACTIVO
+[22:37:07]    4| CL 14D 39-87 APT CASA                                        Servicios Actual N
+[22:37:07]    5| VILLAVICENCIO                  Division.....: RCE            MODEM WIFI F   1
+[22:37:07]    6| 008                            Comunidad: VILLAVICEN VIL     SUSC CLARO V   1
+[22:37:07]    7| (Unid)                         Cd.Facturacion MENSUAL        FUNCIONALIDA   1
+[22:37:07]    8| (Ofic)                    RSch: DEI3       TXR:              LD 30 MINUTO   1
+[22:37:07]    9| (3rd )               RCE / VIL VILLAVICENCIO                 HBO MAX BAS    1 +
+[22:37:07]   10| Dia de cargo       : 10th Del mes
+[22:37:07]   11| Ult fecha de cargo Mar 10/26 Fecha de digitacion Nov 07/25
+[22:37:07]   12| Fecha de instalacin Nov 07/25
+[22:37:07]   13| Fech.Ultima factura: Mar 10/26
+[22:37:07]   14| Total Ultim.Factura:      100316,00
+[22:37:07]   15| Ult. fecha de pago : Mar 12/26       Ultima OT o LLS    : 457301417     6422206
+[22:37:07]   16| Ultimo Pago hecho  :      100316,00  Fecha Ultima OT o LLS: Nov 07/25 Ene 05/26
+[22:37:07]   17| Saldo actual       :
+[22:37:07]   18| Renta mensual      :       99900,00
+[22:37:07]   19| Sub. Class
+[22:37:07]   20| Ultima fecha de firma: Nov 04/25 Cont  +
+[22:37:07]   21| F3=Fin   F5=Pago      F6=PPV F7=NotasE F8=Dir/Corr  F9=FPA  F10=Equi
+[22:37:07]   22| F13=Hist/Cr             F15=OT CS/DX    F16=Unidad
+[22:37:07]   23| F19=OT/L F20=DepSeg   F21=ActSus  F22=RegIpqr  F23=LLS      F24=M?
+[22:37:07]   24| 
+[22:37:07]   25| 
+[22:37:07]   26| 
+[22:37:07]   27| 
+[22:37:07]   28| 
+[22:37:07]   29| 
+[22:37:07]   30| 
+[22:37:07]   31| 
+[22:37:07]   32| 
+[22:37:07]   33| 
+[22:37:07]   34| 
+[22:37:07]   35| 
+[22:37:07]   36| 
+[22:37:07]   37| 
+[22:37:07]   38| 
+[22:37:07]   39| 
+[22:37:07]   40| 
+[22:37:07]   41| 
+[22:37:07]   42| 
+[22:37:07]   43| 
+[22:37:07]   --- FIN PANTALLA ---
+[22:37:07] 
+=== P5 -> P6 (PF22) ===
+[22:37:07]   PF(22) resp: U U U C(192.168.5.25) C 4 43 80 19 69 0x0 -
+ok
+[22:37:08]   Pantalla tras PF(22): P5_CONSULTA_SUS
+[22:37:08]   Enviando Enter para confirmar...
+[22:37:10]   Pantalla tras Enter: P6_LOG_LLAMADAS
+[22:37:10]   --- PANTALLA [P6] ---
+[22:37:10]    1| CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+[22:37:10]    2| 
+[22:37:10]    3| GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+[22:37:10]    4| CL 14D 39-87 APT CASA                   VILLAVICENCIO
+[22:37:10]    5| Telef:
+[22:37:10]    6| 
+[22:37:10]    7| Razon llamada  :         Sub Razon de llamada :
+[22:37:10]    8| Sub Razon de llamada :
+[22:37:10]    9| Sub Razon de llamada :
+[22:37:10]   10| Sub Razon de llamada :
+[22:37:10]   11| Sub Razon de llamada :
+[22:37:10]   12| Sub Razon de llamada :
+[22:37:10]   13| 
+[22:37:10]   14| Notas:
+[22:37:10]   15| 
+[22:37:10]   16| 
+[22:37:10]   17| 
+[22:37:10]   18| 
+[22:37:10]   19| 
+[22:37:10]   20| 
+[22:37:10]   21| 
+[22:37:10]   22| 
+[22:37:10]   23| F3=Fin  F7=Notas Especia F12=Anterior F13=Log Historia Suscripto
+[22:37:10]   24| 
+[22:37:10]   25| 
+[22:37:10]   26| 
+[22:37:10]   27| 
+[22:37:10]   28| 
+[22:37:10]   29| 
+[22:37:10]   30| 
+[22:37:10]   31| 
+[22:37:10]   32| 
+[22:37:10]   33| 
+[22:37:10]   34| 
+[22:37:10]   35| 
+[22:37:10]   36| 
+[22:37:10]   37| 
+[22:37:10]   38| 
+[22:37:10]   39| 
+[22:37:10]   40| 
+[22:37:10]   41| 
+[22:37:10]   42| 
+[22:37:10]   43| 
+[22:37:10]   --- FIN PANTALLA ---
+[22:37:10] 
+=== P6 -> P7 (PF13) ===
+[22:37:10]   PF(13) resp: U U U C(192.168.5.25) C 4 43 80 6 19 0x0 -
+ok
+[22:37:12]   Pantalla tras PF(13): P7_HISTORIA
+[22:37:12]   --- PANTALLA [P7] ---
+[22:37:12]    1| CLG110I-1             Historia y Registro Llamadas Suscriptor
+[22:37:12]    2| ACTIVO
+[22:37:12]    3| GALINDO, LUZ ANGELA LEVA                      34670181           PQR Activo
+[22:37:12]    4| CL 14D 39-87 APT CASA                   VILLAVICENCIO
+[22:37:12]    5| Telef:
+[22:37:12]    6| 
+[22:37:12]    7| 1=Seleccio
+[22:37:12]    8| Fecha      Hora     Usuario    Razones        Notas
+[22:37:12]    9| Ene 29/26  17:13:48  C46014955   SAC            GESTION CLIENTES CRITICOS
+[22:37:12]   10| Ene 28/26  21:28:26  C46373664   SOP            Caso #2115440701Id de ses
+[22:37:12]   11| Ene 28/26   9:43:39  C46334684   SCC                         CIERRE DE CI
+[22:37:12]   12| Ene 07/26  11:39:30  C46216014   GES            GES_STA VER NOTAS  F7
+[22:37:12]   13| Ene 05/26  15:43:08  C46368038   CLA            CHAT CAIDO
+[22:37:12]   14| Nov 18/25  17:01:37  C46231450   CM
+[22:37:12]   15| Nov 08/25  13:26:45  C46231450   CM
+[22:37:12]   16| Nov 07/25  18:58:24  C46242639   CM
+[22:37:12]   17| Nov 07/25  18:18:34  C46242639   CM
+[22:37:12]   18| Nov 07/25  18:13:09  C46318364   CTA
+[22:37:12]   19| Nov 07/25  17:47:11  C46242639   CM
+[22:37:12]   20| Nov 07/25  16:58:02  C46242639   CM
+[22:37:12]   21| M?...
+[22:37:12]   22| F3=Sali   F12=Anterior  F15=Veces/Despl  F16=Muestra PQR
+[22:37:12]   23| 
+[22:37:12]   24| 
+[22:37:12]   25| 
+[22:37:12]   26| 
+[22:37:12]   27| 
+[22:37:12]   28| 
+[22:37:12]   29| 
+[22:37:12]   30| 
+[22:37:12]   31| 
+[22:37:12]   32| 
+[22:37:12]   33| 
+[22:37:12]   34| 
+[22:37:12]   35| 
+[22:37:12]   36| 
+[22:37:12]   37| 
+[22:37:12]   38| 
+[22:37:12]   39| 
+[22:37:12]   40| 
+[22:37:12]   41| 
+[22:37:12]   42| 
+[22:37:12]   43| 
+[22:37:12]   --- FIN PANTALLA ---
+[22:37:12] 
+=== P7 -> P8 (PF16) ===
+[22:37:12]   PF(16) resp: U U U C(192.168.5.25) C 4 43 80 8 1 0x0 -
+ok
+[22:37:14]   Pantalla tras PF(16): P8_PQR_LIST
+[22:37:14]   --- PANTALLA [P8] ---
+[22:37:14]    1| 
+[22:37:14]    2| PQRV001I                          PQR Module                          19/03/26
+[22:37:14]    3| C46415750      PQR: COMPLAINT MONITORING                              17:38:34
+[22:37:14]    4| 
+[22:37:14]    5| GALINDO, LUZ ANGELA LEVA                                         ? 34670181
+[22:37:14]    6| 
+[22:37:14]    7| 1=Update      2=Create Resource Replacement   3=Notification   4=Escalate
+[22:37:14]    8| 5=View PQR      6=Finalize PQR        7=Close PQR       8=View ADJ
+[22:37:14]    9| 9=View CH     R=Resolution Process  I=Investigate Status  A=Auxiliary Info
+[22:37:14]   10| 
+[22:37:14]   11| Sl PQR?         TYP/STS Commitment RCV.User/Date          Send To      ?Day
+[22:37:14]   12| Created By    Inv?          Phone?      Total Adj$       Stage  Regulatory
+[22:37:14]   13| 1102498037  G F  Ene 29/26  C46014955  Ene 29/26   FAGONZALE1  00000
+[22:37:14]   14| 1102403951  P F  Ene 28/26  C46373664  Ene 28/26   FAGONZALE1  00000
+[22:37:14]   15| 
+[22:37:14]   16| 
+[22:37:14]   17| 
+[22:37:14]   18| 
+[22:37:14]   19| 
+[22:37:14]   20| 
+[22:37:14]   21| 
+[22:37:14]   22| Final
+[22:37:14]   23| F15=Fold/Unfold          F5=Refresh               F12=Return
+[22:37:14]   24| 
+[22:37:14]   25| 
+[22:37:14]   26| 
+[22:37:14]   27| 
+[22:37:14]   28| 
+[22:37:14]   29| 
+[22:37:14]   30| 
+[22:37:14]   31| 
+[22:37:14]   32| 
+[22:37:14]   33| 
+[22:37:14]   34| 
+[22:37:14]   35| 
+[22:37:14]   36| 
+[22:37:14]   37| 
+[22:37:14]   38| 
+[22:37:14]   39| 
+[22:37:14]   40| 
+[22:37:14]   41| 
+[22:37:14]   42| 
+[22:37:14]   43| 
+[22:37:14]   --- FIN PANTALLA ---
+[22:37:14] 
+=== P8 -> P9 (seleccion fila 1) ===
+[22:37:14]   --- PANTALLA [P8_SELECCION] ---
+[22:37:14]    1| 
+[22:37:14]    2| PQRV001I                          PQR Module                          19/03/26
+[22:37:14]    3| C46415750      PQR: COMPLAINT MONITORING                              17:38:34
+[22:37:14]    4| 
+[22:37:14]    5| GALINDO, LUZ ANGELA LEVA                                         ? 34670181
+[22:37:14]    6| 
+[22:37:14]    7| 1=Update      2=Create Resource Replacement   3=Notification   4=Escalate
+[22:37:14]    8| 5=View PQR      6=Finalize PQR        7=Close PQR       8=View ADJ
+[22:37:14]    9| 9=View CH     R=Resolution Process  I=Investigate Status  A=Auxiliary Info
+[22:37:14]   10| 
+[22:37:14]   11| Sl PQR?         TYP/STS Commitment RCV.User/Date          Send To      ?Day
+[22:37:14]   12| Created By    Inv?          Phone?      Total Adj$       Stage  Regulatory
+[22:37:14]   13| 1      1102498037  G F  Ene 29/26  C46014955  Ene 29/26   FAGONZALE1  00000
+[22:37:14]   14| 1102403951  P F  Ene 28/26  C46373664  Ene 28/26   FAGONZALE1  00000
+[22:37:14]   15| 
+[22:37:14]   16| 
+[22:37:14]   17| 
+[22:37:14]   18| 
+[22:37:14]   19| 
+[22:37:14]   20| 
+[22:37:14]   21| 
+[22:37:14]   22| Final
+[22:37:14]   23| F15=Fold/Unfold          F5=Refresh               F12=Return
+[22:37:14]   24| 
+[22:37:14]   25| 
+[22:37:14]   26| 
+[22:37:14]   27| 
+[22:37:14]   28| 
+[22:37:14]   29| 
+[22:37:14]   30| 
+[22:37:14]   31| 
+[22:37:14]   32| 
+[22:37:14]   33| 
+[22:37:14]   34| 
+[22:37:14]   35| 
+[22:37:14]   36| 
+[22:37:14]   37| 
+[22:37:14]   38| 
+[22:37:14]   39| 
+[22:37:14]   40| 
+[22:37:14]   41| 
+[22:37:14]   42| 
+[22:37:14]   43| 
+[22:37:14]   --- FIN PANTALLA ---
+[22:37:14]   Enter resp: U U U C(192.168.5.25) C 4 43 80 13 3 0x0 -
+ok
+[22:37:16]   Pantalla tras Enter P8: P9_PQR_DETAIL
+[22:37:16]   --- PANTALLA [P9] ---
+[22:37:16]    1| 
+[22:37:16]    2| PQRV005I                          PQR Module                          19/03/26
+[22:37:16]    3| C46415750      PQR: COMPLAINT MONITORING                              17:38:36
+[22:37:16]    4| ? 34670181
+[22:37:16]    5| 1310 LUZ ANGELA GALI                           PQR?      1102498037
+[22:37:16]    6| PQR Government No:
+[22:37:16]    7| 1=View Log    2=Requirement                     4=Escalate  5=View PQR
+[22:37:16]    8| 7=Close      8=View ADJ   9=Set ADJ$   U=Update Type/Service
+[22:37:16]    9| 
+[22:37:16]   10| Sl RZ/Sub-RZ     SRV   TYP/STS   Commitment           Total ADJ$    ?Day
+[22:37:16]   11| Inv?         Phone?         ?Day NoSrv   Stage & Desc
+[22:37:16]   12| SAC NPP      N      G F     Ene 29/26                  0,00    00000
+[22:37:16]   13| 
+[22:37:16]   14| 
+[22:37:16]   15| 
+[22:37:16]   16| 
+[22:37:16]   17| 
+[22:37:16]   18| 
+[22:37:16]   19| 
+[22:37:16]   20| Final
+[22:37:16]   21| 
+[22:37:16]   22| 
+[22:37:16]   23| F15=Fold/Unfold       F5=Refresh             F6=Create     F12=Return
+[22:37:16]   24| 
+[22:37:16]   25| 
+[22:37:16]   26| 
+[22:37:16]   27| 
+[22:37:16]   28| 
+[22:37:16]   29| 
+[22:37:16]   30| 
+[22:37:16]   31| 
+[22:37:16]   32| 
+[22:37:16]   33| 
+[22:37:16]   34| 
+[22:37:16]   35| 
+[22:37:16]   36| 
+[22:37:16]   37| 
+[22:37:16]   38| 
+[22:37:16]   39| 
+[22:37:16]   40| 
+[22:37:16]   41| 
+[22:37:16]   42| 
+[22:37:16]   43| 
+[22:37:16]   --- FIN PANTALLA ---
+[22:37:16] 
+=== P9 -> P10 (seleccion fila 1) ===
+[22:37:17]   --- PANTALLA [P9_SELECCION] ---
+[22:37:17]    1| 
+[22:37:17]    2| PQRV005I                          PQR Module                          19/03/26
+[22:37:17]    3| C46415750      PQR: COMPLAINT MONITORING                              17:38:36
+[22:37:17]    4| ? 34670181
+[22:37:17]    5| 1310 LUZ ANGELA GALI                           PQR?      1102498037
+[22:37:17]    6| PQR Government No:
+[22:37:17]    7| 1=View Log    2=Requirement                     4=Escalate  5=View PQR
+[22:37:17]    8| 7=Close      8=View ADJ   9=Set ADJ$   U=Update Type/Service
+[22:37:17]    9| 
+[22:37:17]   10| Sl RZ/Sub-RZ     SRV   TYP/STS   Commitment           Total ADJ$    ?Day
+[22:37:17]   11| Inv?         Phone?         ?Day NoSrv   Stage & Desc
+[22:37:17]   12| 1   SAC NPP      N      G F     Ene 29/26                  0,00    00000
+[22:37:17]   13| 
+[22:37:17]   14| 
+[22:37:17]   15| 
+[22:37:17]   16| 
+[22:37:17]   17| 
+[22:37:17]   18| 
+[22:37:17]   19| 
+[22:37:17]   20| Final
+[22:37:17]   21| 
+[22:37:17]   22| 
+[22:37:17]   23| F15=Fold/Unfold       F5=Refresh             F6=Create     F12=Return
+[22:37:17]   24| 
+[22:37:17]   25| 
+[22:37:17]   26| 
+[22:37:17]   27| 
+[22:37:17]   28| 
+[22:37:17]   29| 
+[22:37:17]   30| 
+[22:37:17]   31| 
+[22:37:17]   32| 
+[22:37:17]   33| 
+[22:37:17]   34| 
+[22:37:17]   35| 
+[22:37:17]   36| 
+[22:37:17]   37| 
+[22:37:17]   38| 
+[22:37:17]   39| 
+[22:37:17]   40| 
+[22:37:17]   41| 
+[22:37:17]   42| 
+[22:37:17]   43| 
+[22:37:17]   --- FIN PANTALLA ---
+[22:37:17]   Enter resp: U U U C(192.168.5.25) C 4 43 80 11 3 0x0 -
+ok
+[22:37:19]   Pantalla tras Enter P9: P10_CALL_MGMT
+[22:37:19]   --- PANTALLA [P10] ---
+[22:37:19]    1| 
+[22:37:19]    2| PQRV002I                    PQR: Call Management             17:38:39 19/03/26
+[22:37:19]    3| PQR?:          1102498037 F FINALIZED      34670181   SAC NPP
+[22:37:19]    4| PQR Government No:
+[22:37:19]    5| C46014955   Ene 29/26   17:13:49  1310 LUZ ANGELA GALINDO LEVA
+[22:37:19]    6| Commitment  Ene 29/26                      3223168626  3223168626
+[22:37:19]    7| W/O             S/C
+[22:37:19]    8| GESTION CLIENTES CRITICOS SE REALIZA COMUNICACION CON  GALINDO, LUZ ANGELA
+[22:37:19]    9| LEVA      SE BRINDA INFORMACION DE SERVICIOS, ACLARACION DE FACTURA, SE
+[22:37:19]   10| 
+[22:37:19]   11| 1=Details
+[22:37:19]   12| User       Date       Time     Stage                      Send To
+[22:37:19]   13| C46014955  Ene 29/26  17:13:49 NO FOLLOW UP REQUIRED      FAGONZALE1
+[22:37:19]   14| 
+[22:37:19]   15| 
+[22:37:19]   16| 
+[22:37:19]   17| 
+[22:37:19]   18| 
+[22:37:19]   19| 
+[22:37:19]   20| 
+[22:37:19]   21| 
+[22:37:19]   22| 
+[22:37:19]   23| F5=Refresh           F6=Create                           F12=Return
+[22:37:19]   24| 
+[22:37:19]   25| 
+[22:37:19]   26| 
+[22:37:19]   27| 
+[22:37:19]   28| 
+[22:37:19]   29| 
+[22:37:19]   30| 
+[22:37:19]   31| 
+[22:37:19]   32| 
+[22:37:19]   33| 
+[22:37:19]   34| 
+[22:37:19]   35| 
+[22:37:19]   36| 
+[22:37:19]   37| 
+[22:37:19]   38| 
+[22:37:19]   39| 
+[22:37:19]   40| 
+[22:37:19]   41| 
+[22:37:19]   42| 
+[22:37:19]   43| 
+[22:37:19]   --- FIN PANTALLA ---
+[22:37:19] 
+=== P10: EXTRACCION TELEFONOS ===
+[22:37:19]   RESULTADO: OK — Telefonos: ['3223168626', '3223168626']
+[22:37:19]   Captura guardada: captura_TEST_TEST_P10_20260319_223719_1.txt
+[22:37:19] 
+=== RECUPERACION -> P4 ===
+[22:37:19]   Pantalla inicial: P10_CALL_MGMT
+[22:37:19]   [1] Pantalla: P10_CALL_MGMT
+[22:37:19]   En P10_CALL_MGMT — F12=Return...
+[22:37:20]   [2] Pantalla: P9_PQR_DETAIL
+[22:37:20]   En P9_PQR_DETAIL — F12=Return...
+[22:37:22]   [3] Pantalla: P8_PQR_LIST
+[22:37:22]   En P8_PQR_LIST — F12=Return...
+[22:37:23]   [4] Pantalla: P7_HISTORIA
+[22:37:23]   En P7_HISTORIA — F12=Return...
+[22:37:25]   [5] Pantalla: P6_LOG_LLAMADAS
+[22:37:25]   CLG form — intentando escapar con Attn()...
+[22:37:27]   Pantalla tras Attn(): P6_LOG_LLAMADAS
+[22:37:27]   Pantalla contenido: CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :         Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+
+Notas:
+
+
+
+
+
+
+
+
+F3=Fin  F7=Notas Especia F12=Anterior F13=Log Historia Suscripto
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+[22:37:27]   Attn() no funcionó — probando PA(1)...
+[22:37:29]   Pantalla tras PA(1): P6_LOG_LLAMADAS
+[22:37:29]   Pantalla contenido: CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :         Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+..............................................................................
+:  CON050I           RAZONES DE LLAMADA                  (R1)                :
+:  Buscar Descripcion  :                                                     :
+:    Sel                                                     
+[22:37:29]   PA(1) no funcionó — probando Clear()...
+[22:37:31]   Pantalla tras Clear(): P6_LOG_LLAMADAS
+[22:37:31]   Pantalla contenido: CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :         Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+..............................................................................
+:  CON050I           RAZONES DE LLAMADA                  (R1)                :
+:  Buscar Descripcion  :                                                     :
+:    Sel                                                     
+[22:37:31]   CLG100I IPQR — posicionando cursor en campo Razon llamada...
+[22:37:31]   Cursor inicial (0-indexed): data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:32]   [SAC] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 23
+U U U C(192.168.5.25) C 4 43 80 6 23 0x0 -
+ok
+[22:37:32]   [SAC] PF(3): U U U C(192.168.5.25) C 4 43 80 6 23 0x0 -
+ok
+[22:37:33]   [SAC] pantalla post: P6_LOG_LLAMADAS
+[22:37:33]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:34]   [SOP] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:34]   [SOP] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:35]   [SOP] pantalla post: P6_LOG_LLAMADAS
+[22:37:35]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:36]   [GES] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:36]   [GES] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:37]   [GES] pantalla post: P6_LOG_LLAMADAS
+[22:37:37]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:38]   [CLA] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:38]   [CLA] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:39]   [CLA] pantalla post: P6_LOG_LLAMADAS
+[22:37:39]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:40]   [CM] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:40]   [CM] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:41]   [CM] pantalla post: P6_LOG_LLAMADAS
+[22:37:41]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:42]   [CTA] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:42]   [CTA] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:44]   [CTA] pantalla post: P6_LOG_LLAMADAS
+[22:37:44]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:44]   [SCC] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:44]   [SCC] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:46]   [SCC] pantalla post: P6_LOG_LLAMADAS
+[22:37:46]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:46]   [SAT] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:46]   [SAT] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:48]   [SAT] pantalla post: P6_LOG_LLAMADAS
+[22:37:48]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:48]   [COM] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:48]   [COM] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:50]   [COM] pantalla post: P6_LOG_LLAMADAS
+[22:37:50]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:50]   Ningún código CLG funcionó.
+[22:37:50]   [6] Pantalla: P6_LOG_LLAMADAS
+[22:37:50]   CLG form — intentando escapar con Attn()...
+[22:37:52]   Pantalla tras Attn(): P6_LOG_LLAMADAS
+[22:37:52]   Pantalla contenido: CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :   SAC   Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+..............................................................................
+:  CON050I           RAZONES DE LLAMADA                  (R1)                :
+:  Buscar Descripcion  :                                                     :
+:    Sel                                                     
+[22:37:52]   Attn() no funcionó — probando PA(1)...
+[22:37:54]   Pantalla tras PA(1): P6_LOG_LLAMADAS
+[22:37:54]   Pantalla contenido: CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :   SAC   Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+..............................................................................
+:  CON050I           RAZONES DE LLAMADA                  (R1)                :
+:  Buscar Descripcion  :                                                     :
+:    Sel                                                     
+[22:37:54]   PA(1) no funcionó — probando Clear()...
+[22:37:56]   Pantalla tras Clear(): P6_LOG_LLAMADAS
+[22:37:56]   Pantalla contenido: CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :   SAC   Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+..............................................................................
+:  CON050I           RAZONES DE LLAMADA                  (R1)                :
+:  Buscar Descripcion  :                                                     :
+:    Sel                                                     
+[22:37:56]   CLG100I IPQR — posicionando cursor en campo Razon llamada...
+[22:37:56]   Cursor inicial (0-indexed): data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:57]   [SAC] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:57]   [SAC] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:58]   [SAC] pantalla post: P6_LOG_LLAMADAS
+[22:37:58]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:37:59]   [SOP] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:37:59]   [SOP] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:00]   [SOP] pantalla post: P6_LOG_LLAMADAS
+[22:38:00]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:38:01]   [GES] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:01]   [GES] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:02]   [GES] pantalla post: P6_LOG_LLAMADAS
+[22:38:02]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:38:03]   [CLA] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:03]   [CLA] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:05]   [CLA] pantalla post: P6_LOG_LLAMADAS
+[22:38:05]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:38:05]   [CM] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:05]   [CM] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:07]   [CM] pantalla post: P6_LOG_LLAMADAS
+[22:38:07]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:38:07]   [CTA] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:07]   [CTA] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:09]   [CTA] pantalla post: P6_LOG_LLAMADAS
+[22:38:09]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:38:09]   [SCC] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:09]   [SCC] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:11]   [SCC] pantalla post: P6_LOG_LLAMADAS
+[22:38:11]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:38:11]   [SAT] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:11]   [SAT] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:13]   [SAT] pantalla post: P6_LOG_LLAMADAS
+[22:38:13]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:38:14]   [COM] Ascii(6,20,5)='data: SAC  \nU U U C(' cursor=data: 6 20
+U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:14]   [COM] PF(3): U U U C(192.168.5.25) C 4 43 80 6 20 0x0 -
+ok
+[22:38:15]   [COM] pantalla post: P6_LOG_LLAMADAS
+[22:38:15]   ERR_MSG: : No se permite la tecla de funci?                                           :
+[22:38:15]   Ningún código CLG funcionó.
+[22:38:15]   [7] Pantalla: P6_LOG_LLAMADAS
+[22:38:15]   CLG form — intentando escapar con Attn()...
+[22:38:17]   Pantalla tras Attn(): P6_LOG_LLAMADAS
+[22:38:17]   Pantalla contenido: CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :   SAC   Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+..............................................................................
+:  CON050I           RAZONES DE LLAMADA                  (R1)                :
+:  Buscar Descripcion  :                                                     :
+:    Sel                                                     
+[22:38:17]   Attn() no funcionó — probando PA(1)...
+[22:38:19]   Pantalla tras PA(1): P6_LOG_LLAMADAS
+[22:38:19]   Pantalla contenido: CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :   SAC   Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+..............................................................................
+:  CON050I           RAZONES DE LLAMADA                  (R1)                :
+:  Buscar Descripcion  :                                                     :
+:    Sel                                                     
+[22:38:19]   PA(1) no funcionó — probando Clear()...
+[22:38:21]   Pantalla tras Clear(): P6_LOG_LLAMADAS
+[22:38:21]   Pantalla contenido: CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :   SAC   Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+..............................................................................
+:  CON050I           RAZONES DE LLAMADA                  (R1)                :
+:  Buscar Descripcion  :                                                     :
+:    Sel                                                     
+[22:38:21]   FALLO: CLG form no responde a Attn/PA1/Clear ni se puede rellenar
+[22:38:21]   Captura guardada: captura_MAX_CLG_CLG_FALLO_20260319_223821_2.txt
+[22:38:21] Conexion cerrada

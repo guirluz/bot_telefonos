@@ -1,0 +1,762 @@
+[21:17:37] ======================================================================
+[21:17:37] BOT TELEFONOS (s3270 - Linux/Docker)
+[21:17:37] ======================================================================
+[21:17:37] Conectando a 192.168.5.25:992...
+[21:17:40] Conectado al mainframe
+[21:17:40]   --- PANTALLA [CONEXION_INICIAL] ---
+[21:17:40]    1| Inicio de Sesi?
+[21:17:40]    2| Sistema:   S10C78C2    Subsistema:   QINTER2           Pantalla: QPADEV004J
+[21:17:40]    3| Usuario . . . .
+[21:17:40]    4| Contrase? . .
+[21:17:40]    5| 
+[21:17:40]    6| 
+[21:17:40]    7| 
+[21:17:40]    8| 
+[21:17:40]    9| 
+[21:17:40]   10| 
+[21:17:40]   11| 
+[21:17:40]   12| 
+[21:17:40]   13| 
+[21:17:40]   14| 
+[21:17:40]   15| 
+[21:17:40]   16| 
+[21:17:40]   17| 
+[21:17:40]   18| 
+[21:17:40]   19| Este sistema  es  s?  para  prop?tos autorizados  por  TELMEX COLOMBIA S.A. El p
+[21:17:40]   20| ropietario   del   usuario  es  responsable del uso  y  de  las  operacioneso tr
+[21:17:40]   21| ansacciones que se realicen en el sistema con el mismo.   Si  a?no cuentacon  un
+[21:17:40]   22| usuario  para  el  cumplimiento de sus labores solic?elo ante  su jefeinmediat
+[21:17:40]   23| o       de      conformidad      con    el  procedimiento   establecido
+[21:17:40]   24| (C) COPYRIGHT IBM CORP. 1980, 2018.
+[21:17:40]   25| 
+[21:17:40]   26| 
+[21:17:40]   27| 
+[21:17:40]   28| 
+[21:17:40]   29| 
+[21:17:40]   30| 
+[21:17:40]   31| 
+[21:17:40]   32| 
+[21:17:40]   33| 
+[21:17:40]   34| 
+[21:17:40]   35| 
+[21:17:40]   36| 
+[21:17:40]   37| 
+[21:17:40]   38| 
+[21:17:40]   39| 
+[21:17:40]   40| 
+[21:17:40]   41| 
+[21:17:40]   42| 
+[21:17:40]   43| 
+[21:17:40]   --- FIN PANTALLA ---
+[21:17:40] 
+=== P1: LOGIN ===
+[21:17:41] -> Enter Login -> P2 o P3
+[21:17:41]   s3270 resp [Enter()]: U U U C(192.168.5.25) C 4 43 80 3 36 0x0 -
+ok
+[21:17:41]   Monitoreando errores en L24 durante 3s...
+[21:17:44]   No se detectaron errores
+[21:17:44]   Pantalla cambio
+[21:17:44]   Enter Login -> P2 o P3 - OK
+[21:17:44]   --- PANTALLA [Enter Login -> P2 o P3] ---
+[21:17:44]    1| Informaci?de inicio de sesi?[0m
+[21:17:44]    2| Sistema:   S10C78C2
+[21:17:44]    3| Inicio de sesi?anterior  . . . . . . . . :   19/03/26  16:13:01
+[21:17:44]    4| 
+[21:17:44]    5| 
+[21:17:44]    6| 
+[21:17:44]    7| 
+[21:17:44]    8| 
+[21:17:44]    9| 
+[21:17:44]   10| 
+[21:17:44]   11| 
+[21:17:44]   12| 
+[21:17:44]   13| 
+[21:17:44]   14| 
+[21:17:44]   15| 
+[21:17:44]   16| 
+[21:17:44]   17| 
+[21:17:44]   18| 
+[21:17:44]   19| 
+[21:17:44]   20| 
+[21:17:44]   21| Pulse Intro para continuar.
+[21:17:44]   22| 
+[21:17:44]   23| F3=Salir de petici?de inicio de sesi?  F9=Cambiar contrase?
+[21:17:44]   24| (C) COPYRIGHT IBM CORP. 1980, 2018.
+[21:17:44]   25| 
+[21:17:44]   26| 
+[21:17:44]   27| 
+[21:17:44]   28| 
+[21:17:44]   29| 
+[21:17:44]   30| 
+[21:17:44]   31| 
+[21:17:44]   32| 
+[21:17:44]   33| 
+[21:17:44]   34| 
+[21:17:44]   35| 
+[21:17:44]   36| 
+[21:17:44]   37| 
+[21:17:44]   38| 
+[21:17:44]   39| 
+[21:17:44]   40| 
+[21:17:44]   41| 
+[21:17:44]   42| 
+[21:17:44]   43| 
+[21:17:44]   --- FIN PANTALLA ---
+[21:17:44]   Pantalla tras login: P2_INFO
+[21:17:44] 
+=== P2: INFO SESION ===
+[21:17:44] -> Enter Info -> P3
+[21:17:44]   s3270 resp [Enter()]: U U U C(192.168.5.25) C 4 43 80 0 0 0x0 -
+ok
+[21:17:45]   Monitoreando errores en L24 durante 2s...
+[21:17:47]   No se detectaron errores
+[21:17:47]   Pantalla cambio
+[21:17:47]   Enter Info -> P3 - OK
+[21:17:47]   --- PANTALLA [Enter Info -> P3] ---
+[21:17:47]    1| SCABLE          Menu Principal Sistema de Administracion Cable   RR Enterprises
+[21:17:47]    2| 
+[21:17:47]    3| Seleccione una de las siguientes opciones:
+[21:17:47]    4| 
+[21:17:47]    5| 1. Busqueda o Consulta del Suscriptor o la Casa
+[21:17:47]    6| 2. Mantenimiento de Archivos
+[21:17:47]    7| 3. Recibos de Caja, Ajustes de Caja y Depositos de Seguridad
+[21:17:47]    8| 4. Ordenes de Trabajo y Llamadas de Servicio
+[21:17:47]    9| 5. Reportes                              15. Addressable
+[21:17:47]   10| 6. Control de Inventario de Equipos      16. Telefon?
+[21:17:47]   11| 7. Parametros del Sistema                17. PQR
+[21:17:47]   12| 8. Fin de Dia
+[21:17:47]   13| 9. Fin de Mes
+[21:17:47]   14| 10. Fin de A?o
+[21:17:47]   15| 11. Miscelaneos
+[21:17:47]   16| 12. Co-Op Membership
+[21:17:47]   17| 13. TeleMercadeo
+[21:17:47]   18| 14. Utilidades PPV                        90. Finalizar Sesi?
+[21:17:47]   19| Selecci?o mandato
+[21:17:47]   20| ===>
+[21:17:47]   21| 
+[21:17:47]   22| F3=Salir  F4=Solicitud   F9=Recuperar  F12=Cancelar
+[21:17:47]   23| 
+[21:17:47]   24| 
+[21:17:47]   25| 
+[21:17:47]   26| 
+[21:17:47]   27| 
+[21:17:47]   28| 
+[21:17:47]   29| 
+[21:17:47]   30| 
+[21:17:47]   31| 
+[21:17:47]   32| 
+[21:17:47]   33| 
+[21:17:47]   34| 
+[21:17:47]   35| 
+[21:17:47]   36| 
+[21:17:47]   37| 
+[21:17:47]   38| 
+[21:17:47]   39| 
+[21:17:47]   40| 
+[21:17:47]   41| 
+[21:17:47]   42| 
+[21:17:47]   43| 
+[21:17:47]   --- FIN PANTALLA ---
+[21:17:47] 
+=== P3: MENU PRINCIPAL -> P4 ===
+[21:17:47] -> Enter Menu (1) -> P4
+[21:17:47]   s3270 resp [Enter()]: U U U C(192.168.5.25) C 4 43 80 19 7 0x0 -
+ok
+[21:17:48]   Monitoreando errores en L24 durante 2s...
+[21:17:50]   No se detectaron errores
+[21:17:50]   Pantalla cambio
+[21:17:50]   Enter Menu (1) -> P4 - OK
+[21:17:50]   --- PANTALLA [Enter Menu (1) -> P4] ---
+[21:17:50]    1| CTS000        BUSQUEDA Y CONSULTA DE SUSCRIPTORES Y DE UNIDADES
+[21:17:50]    2| Nom :
+[21:17:50]    3| Nombre               :
+[21:17:50]    4| Apellido(s)          :
+[21:17:50]    5| 
+[21:17:50]    6| 
+[21:17:50]    7| 
+[21:17:50]    8| Direccion:
+[21:17:50]    9| Numero               :
+[21:17:50]   10| Calle                :
+[21:17:50]   11| No. Apartamento      :
+[21:17:50]   12| Codigo Comunidad     :
+[21:17:50]   13| Codigo Division      :
+[21:17:50]   14| Codigo Postal        :
+[21:17:50]   15| Etiqueta de la unidad:                                              N
+[21:17:50]   16| Nombre del Conyugue  :
+[21:17:50]   17| Equipo Inventario    :
+[21:17:50]   18| Telefono             :
+[21:17:50]   19| Cuenta del Suscriptor:
+[21:17:50]   20| F12=Ult.Cta  F4=Calendar
+[21:17:50]   21| F2=NotasMisc F5=Calles                 F7=Cuenta    F8=BusNombre F9=Direccion
+[21:17:50]   22| F10=BuUnidad              F13=Equipos  F14=BusTelef F15=BuEtique F16=BuConyug
+[21:17:50]   23| F17=NotasCom                           F20=Tarifa   F21=BuAdicio F22=Borra
+[21:17:50]   24| 
+[21:17:50]   25| 
+[21:17:50]   26| 
+[21:17:50]   27| 
+[21:17:50]   28| 
+[21:17:50]   29| 
+[21:17:50]   30| 
+[21:17:50]   31| 
+[21:17:50]   32| 
+[21:17:50]   33| 
+[21:17:50]   34| 
+[21:17:50]   35| 
+[21:17:50]   36| 
+[21:17:50]   37| 
+[21:17:50]   38| 
+[21:17:50]   39| 
+[21:17:50]   40| 
+[21:17:50]   41| 
+[21:17:50]   42| 
+[21:17:50]   43| 
+[21:17:50]   --- FIN PANTALLA ---
+[21:17:50]   En P4 (Busqueda) - Listo para consultas
+[21:17:50] 
+=== TEST: BUSQUEDA POR CUENTA ===
+[21:17:52]   --- PANTALLA [P4_CON_CUENTA] ---
+[21:17:52]    1| CTS000        BUSQUEDA Y CONSULTA DE SUSCRIPTORES Y DE UNIDADES
+[21:17:52]    2| Nom :
+[21:17:52]    3| Nombre               :
+[21:17:52]    4| Apellido(s)          :
+[21:17:52]    5| 
+[21:17:52]    6| 
+[21:17:52]    7| 
+[21:17:52]    8| Direccion:
+[21:17:52]    9| Numero               :
+[21:17:52]   10| Calle                :
+[21:17:52]   11| No. Apartamento      :
+[21:17:52]   12| Codigo Comunidad     :
+[21:17:52]   13| Codigo Division      :
+[21:17:52]   14| Codigo Postal        :
+[21:17:52]   15| Etiqueta de la unidad:                                              N
+[21:17:52]   16| Nombre del Conyugue  :
+[21:17:52]   17| Equipo Inventario    :
+[21:17:52]   18| Telefono             :
+[21:17:52]   19| Cuenta del Suscriptor:  34670181
+[21:17:52]   20| F12=Ult.Cta  F4=Calendar
+[21:17:52]   21| F2=NotasMisc F5=Calles                 F7=Cuenta    F8=BusNombre F9=Direccion
+[21:17:52]   22| F10=BuUnidad              F13=Equipos  F14=BusTelef F15=BuEtique F16=BuConyug
+[21:17:52]   23| F17=NotasCom                           F20=Tarifa   F21=BuAdicio F22=Borra
+[21:17:52]   24| 
+[21:17:52]   25| 
+[21:17:52]   26| 
+[21:17:52]   27| 
+[21:17:52]   28| 
+[21:17:52]   29| 
+[21:17:52]   30| 
+[21:17:52]   31| 
+[21:17:52]   32| 
+[21:17:52]   33| 
+[21:17:52]   34| 
+[21:17:52]   35| 
+[21:17:52]   36| 
+[21:17:52]   37| 
+[21:17:52]   38| 
+[21:17:52]   39| 
+[21:17:52]   40| 
+[21:17:52]   41| 
+[21:17:52]   42| 
+[21:17:52]   43| 
+[21:17:52]   --- FIN PANTALLA ---
+[21:17:52] -> PF(7) (F7=Cuenta) -> P5
+[21:17:52]   PF(7) resp: U U U C(192.168.5.25) C 4 43 80 18 34 0x0 -
+ok
+[21:17:53]   Pantalla tras PF(7): P5_CONSULTA_SUS
+[21:17:53]   --- PANTALLA [P5] ---
+[21:17:53]    1| CTS000-16-1              CONSULTA DE SUSCRIPTORES
+[21:17:53]    2| CLAUSULA DE PERMAN                                   ?: 34670181
+[21:17:53]    3| 1310 LUZ ANGELA GALINDO LEVA                                     ACTIVO
+[21:17:53]    4| CL 14D 39-87 APT CASA                                        Servicios Actual N
+[21:17:53]    5| VILLAVICENCIO                  Division.....: RCE            MODEM WIFI F   1
+[21:17:53]    6| 008                            Comunidad: VILLAVICEN VIL     SUSC CLARO V   1
+[21:17:53]    7| (Unid)                         Cd.Facturacion MENSUAL        FUNCIONALIDA   1
+[21:17:53]    8| (Ofic)                    RSch: DEI3       TXR:              LD 30 MINUTO   1
+[21:17:53]    9| (3rd )               RCE / VIL VILLAVICENCIO                 HBO MAX BAS    1 +
+[21:17:53]   10| Dia de cargo       : 10th Del mes
+[21:17:53]   11| Ult fecha de cargo Mar 10/26 Fecha de digitacion Nov 07/25
+[21:17:53]   12| Fecha de instalacin Nov 07/25
+[21:17:53]   13| Fech.Ultima factura: Mar 10/26
+[21:17:53]   14| Total Ultim.Factura:      100316,00
+[21:17:53]   15| Ult. fecha de pago : Mar 12/26       Ultima OT o LLS    : 457301417     6422206
+[21:17:53]   16| Ultimo Pago hecho  :      100316,00  Fecha Ultima OT o LLS: Nov 07/25 Ene 05/26
+[21:17:53]   17| Saldo actual       :
+[21:17:53]   18| Renta mensual      :       99900,00
+[21:17:53]   19| Sub. Class
+[21:17:53]   20| Ultima fecha de firma: Nov 04/25 Cont  +
+[21:17:53]   21| F3=Fin   F5=Pago      F6=PPV F7=NotasE F8=Dir/Corr  F9=FPA  F10=Equi
+[21:17:53]   22| F13=Hist/Cr             F15=OT CS/DX    F16=Unidad
+[21:17:53]   23| F19=OT/L F20=DepSeg   F21=ActSus  F22=RegIpqr  F23=LLS      F24=M?
+[21:17:53]   24| 
+[21:17:53]   25| 
+[21:17:53]   26| 
+[21:17:53]   27| 
+[21:17:53]   28| 
+[21:17:53]   29| 
+[21:17:53]   30| 
+[21:17:53]   31| 
+[21:17:53]   32| 
+[21:17:53]   33| 
+[21:17:53]   34| 
+[21:17:53]   35| 
+[21:17:53]   36| 
+[21:17:53]   37| 
+[21:17:53]   38| 
+[21:17:53]   39| 
+[21:17:53]   40| 
+[21:17:53]   41| 
+[21:17:53]   42| 
+[21:17:53]   43| 
+[21:17:53]   --- FIN PANTALLA ---
+[21:17:53] 
+=== P5 -> P6 (PF22) ===
+[21:17:53]   PF(22) resp: U U U C(192.168.5.25) C 4 43 80 19 69 0x0 -
+ok
+[21:17:54]   Pantalla tras PF(22): P5_CONSULTA_SUS
+[21:17:54]   Enviando Enter para confirmar...
+[21:17:56]   Pantalla tras Enter: P6_LOG_LLAMADAS
+[21:17:56]   --- PANTALLA [P6] ---
+[21:17:56]    1| CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+[21:17:56]    2| 
+[21:17:56]    3| GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+[21:17:56]    4| CL 14D 39-87 APT CASA                   VILLAVICENCIO
+[21:17:56]    5| Telef:
+[21:17:56]    6| 
+[21:17:56]    7| Razon llamada  :         Sub Razon de llamada :
+[21:17:56]    8| Sub Razon de llamada :
+[21:17:56]    9| Sub Razon de llamada :
+[21:17:56]   10| Sub Razon de llamada :
+[21:17:56]   11| Sub Razon de llamada :
+[21:17:56]   12| Sub Razon de llamada :
+[21:17:56]   13| 
+[21:17:56]   14| Notas:
+[21:17:56]   15| 
+[21:17:56]   16| 
+[21:17:56]   17| 
+[21:17:56]   18| 
+[21:17:56]   19| 
+[21:17:56]   20| 
+[21:17:56]   21| 
+[21:17:56]   22| 
+[21:17:56]   23| F3=Fin  F7=Notas Especia F12=Anterior F13=Log Historia Suscripto
+[21:17:56]   24| 
+[21:17:56]   25| 
+[21:17:56]   26| 
+[21:17:56]   27| 
+[21:17:56]   28| 
+[21:17:56]   29| 
+[21:17:56]   30| 
+[21:17:56]   31| 
+[21:17:56]   32| 
+[21:17:56]   33| 
+[21:17:56]   34| 
+[21:17:56]   35| 
+[21:17:56]   36| 
+[21:17:56]   37| 
+[21:17:56]   38| 
+[21:17:56]   39| 
+[21:17:56]   40| 
+[21:17:56]   41| 
+[21:17:56]   42| 
+[21:17:56]   43| 
+[21:17:56]   --- FIN PANTALLA ---
+[21:17:56] 
+=== P6 -> P7 (PF13) ===
+[21:17:56]   PF(13) resp: U U U C(192.168.5.25) C 4 43 80 6 19 0x0 -
+ok
+[21:17:58]   Pantalla tras PF(13): P7_HISTORIA
+[21:17:58]   --- PANTALLA [P7] ---
+[21:17:58]    1| CLG110I-1             Historia y Registro Llamadas Suscriptor
+[21:17:58]    2| ACTIVO
+[21:17:58]    3| GALINDO, LUZ ANGELA LEVA                      34670181           PQR Activo
+[21:17:58]    4| CL 14D 39-87 APT CASA                   VILLAVICENCIO
+[21:17:58]    5| Telef:
+[21:17:58]    6| 
+[21:17:58]    7| 1=Seleccio
+[21:17:58]    8| Fecha      Hora     Usuario    Razones        Notas
+[21:17:58]    9| Ene 29/26  17:13:48  C46014955   SAC            GESTION CLIENTES CRITICOS
+[21:17:58]   10| Ene 28/26  21:28:26  C46373664   SOP            Caso #2115440701Id de ses
+[21:17:58]   11| Ene 28/26   9:43:39  C46334684   SCC                         CIERRE DE CI
+[21:17:58]   12| Ene 07/26  11:39:30  C46216014   GES            GES_STA VER NOTAS  F7
+[21:17:58]   13| Ene 05/26  15:43:08  C46368038   CLA            CHAT CAIDO
+[21:17:58]   14| Nov 18/25  17:01:37  C46231450   CM
+[21:17:58]   15| Nov 08/25  13:26:45  C46231450   CM
+[21:17:58]   16| Nov 07/25  18:58:24  C46242639   CM
+[21:17:58]   17| Nov 07/25  18:18:34  C46242639   CM
+[21:17:58]   18| Nov 07/25  18:13:09  C46318364   CTA
+[21:17:58]   19| Nov 07/25  17:47:11  C46242639   CM
+[21:17:58]   20| Nov 07/25  16:58:02  C46242639   CM
+[21:17:58]   21| M?...
+[21:17:58]   22| F3=Sali   F12=Anterior  F15=Veces/Despl  F16=Muestra PQR
+[21:17:58]   23| 
+[21:17:58]   24| 
+[21:17:58]   25| 
+[21:17:58]   26| 
+[21:17:58]   27| 
+[21:17:58]   28| 
+[21:17:58]   29| 
+[21:17:58]   30| 
+[21:17:58]   31| 
+[21:17:58]   32| 
+[21:17:58]   33| 
+[21:17:58]   34| 
+[21:17:58]   35| 
+[21:17:58]   36| 
+[21:17:58]   37| 
+[21:17:58]   38| 
+[21:17:58]   39| 
+[21:17:58]   40| 
+[21:17:58]   41| 
+[21:17:58]   42| 
+[21:17:58]   43| 
+[21:17:58]   --- FIN PANTALLA ---
+[21:17:58] 
+=== P7 -> P8 (PF16) ===
+[21:17:58]   PF(16) resp: U U U C(192.168.5.25) C 4 43 80 8 1 0x0 -
+ok
+[21:18:00]   Pantalla tras PF(16): P8_PQR_LIST
+[21:18:00]   --- PANTALLA [P8] ---
+[21:18:00]    1| 
+[21:18:00]    2| PQRV001I                          PQR Module                          19/03/26
+[21:18:00]    3| C46415750      PQR: COMPLAINT MONITORING                              16:19:20
+[21:18:00]    4| 
+[21:18:00]    5| GALINDO, LUZ ANGELA LEVA                                         ? 34670181
+[21:18:00]    6| 
+[21:18:00]    7| 1=Update      2=Create Resource Replacement   3=Notification   4=Escalate
+[21:18:00]    8| 5=View PQR      6=Finalize PQR        7=Close PQR       8=View ADJ
+[21:18:00]    9| 9=View CH     R=Resolution Process  I=Investigate Status  A=Auxiliary Info
+[21:18:00]   10| 
+[21:18:00]   11| Sl PQR?         TYP/STS Commitment RCV.User/Date          Send To      ?Day
+[21:18:00]   12| Created By    Inv?          Phone?      Total Adj$       Stage  Regulatory
+[21:18:00]   13| 1102498037  G F  Ene 29/26  C46014955  Ene 29/26   FAGONZALE1  00000
+[21:18:00]   14| 1102403951  P F  Ene 28/26  C46373664  Ene 28/26   FAGONZALE1  00000
+[21:18:00]   15| 
+[21:18:00]   16| 
+[21:18:00]   17| 
+[21:18:00]   18| 
+[21:18:00]   19| 
+[21:18:00]   20| 
+[21:18:00]   21| 
+[21:18:00]   22| Final
+[21:18:00]   23| F15=Fold/Unfold          F5=Refresh               F12=Return
+[21:18:00]   24| 
+[21:18:00]   25| 
+[21:18:00]   26| 
+[21:18:00]   27| 
+[21:18:00]   28| 
+[21:18:00]   29| 
+[21:18:00]   30| 
+[21:18:00]   31| 
+[21:18:00]   32| 
+[21:18:00]   33| 
+[21:18:00]   34| 
+[21:18:00]   35| 
+[21:18:00]   36| 
+[21:18:00]   37| 
+[21:18:00]   38| 
+[21:18:00]   39| 
+[21:18:00]   40| 
+[21:18:00]   41| 
+[21:18:00]   42| 
+[21:18:00]   43| 
+[21:18:00]   --- FIN PANTALLA ---
+[21:18:00] 
+=== P8 -> P9 (seleccion fila 1) ===
+[21:18:01]   --- PANTALLA [P8_SELECCION] ---
+[21:18:01]    1| 
+[21:18:01]    2| PQRV001I                          PQR Module                          19/03/26
+[21:18:01]    3| C46415750      PQR: COMPLAINT MONITORING                              16:19:20
+[21:18:01]    4| 
+[21:18:01]    5| GALINDO, LUZ ANGELA LEVA                                         ? 34670181
+[21:18:01]    6| 
+[21:18:01]    7| 1=Update      2=Create Resource Replacement   3=Notification   4=Escalate
+[21:18:01]    8| 5=View PQR      6=Finalize PQR        7=Close PQR       8=View ADJ
+[21:18:01]    9| 9=View CH     R=Resolution Process  I=Investigate Status  A=Auxiliary Info
+[21:18:01]   10| 
+[21:18:01]   11| Sl PQR?         TYP/STS Commitment RCV.User/Date          Send To      ?Day
+[21:18:01]   12| Created By    Inv?          Phone?      Total Adj$       Stage  Regulatory
+[21:18:01]   13| 1      1102498037  G F  Ene 29/26  C46014955  Ene 29/26   FAGONZALE1  00000
+[21:18:01]   14| 1102403951  P F  Ene 28/26  C46373664  Ene 28/26   FAGONZALE1  00000
+[21:18:01]   15| 
+[21:18:01]   16| 
+[21:18:01]   17| 
+[21:18:01]   18| 
+[21:18:01]   19| 
+[21:18:01]   20| 
+[21:18:01]   21| 
+[21:18:01]   22| Final
+[21:18:01]   23| F15=Fold/Unfold          F5=Refresh               F12=Return
+[21:18:01]   24| 
+[21:18:01]   25| 
+[21:18:01]   26| 
+[21:18:01]   27| 
+[21:18:01]   28| 
+[21:18:01]   29| 
+[21:18:01]   30| 
+[21:18:01]   31| 
+[21:18:01]   32| 
+[21:18:01]   33| 
+[21:18:01]   34| 
+[21:18:01]   35| 
+[21:18:01]   36| 
+[21:18:01]   37| 
+[21:18:01]   38| 
+[21:18:01]   39| 
+[21:18:01]   40| 
+[21:18:01]   41| 
+[21:18:01]   42| 
+[21:18:01]   43| 
+[21:18:01]   --- FIN PANTALLA ---
+[21:18:01]   Enter resp: U U U C(192.168.5.25) C 4 43 80 13 3 0x0 -
+ok
+[21:18:03]   Pantalla tras Enter P8: P9_PQR_DETAIL
+[21:18:03]   --- PANTALLA [P9] ---
+[21:18:03]    1| 
+[21:18:03]    2| PQRV005I                          PQR Module                          19/03/26
+[21:18:03]    3| C46415750      PQR: COMPLAINT MONITORING                              16:19:23
+[21:18:03]    4| ? 34670181
+[21:18:03]    5| 1310 LUZ ANGELA GALI                           PQR?      1102498037
+[21:18:03]    6| PQR Government No:
+[21:18:03]    7| 1=View Log    2=Requirement                     4=Escalate  5=View PQR
+[21:18:03]    8| 7=Close      8=View ADJ   9=Set ADJ$   U=Update Type/Service
+[21:18:03]    9| 
+[21:18:03]   10| Sl RZ/Sub-RZ     SRV   TYP/STS   Commitment           Total ADJ$    ?Day
+[21:18:03]   11| Inv?         Phone?         ?Day NoSrv   Stage & Desc
+[21:18:03]   12| SAC NPP      N      G F     Ene 29/26                  0,00    00000
+[21:18:03]   13| 
+[21:18:03]   14| 
+[21:18:03]   15| 
+[21:18:03]   16| 
+[21:18:03]   17| 
+[21:18:03]   18| 
+[21:18:03]   19| 
+[21:18:03]   20| Final
+[21:18:03]   21| 
+[21:18:03]   22| 
+[21:18:03]   23| F15=Fold/Unfold       F5=Refresh             F6=Create     F12=Return
+[21:18:03]   24| 
+[21:18:03]   25| 
+[21:18:03]   26| 
+[21:18:03]   27| 
+[21:18:03]   28| 
+[21:18:03]   29| 
+[21:18:03]   30| 
+[21:18:03]   31| 
+[21:18:03]   32| 
+[21:18:03]   33| 
+[21:18:03]   34| 
+[21:18:03]   35| 
+[21:18:03]   36| 
+[21:18:03]   37| 
+[21:18:03]   38| 
+[21:18:03]   39| 
+[21:18:03]   40| 
+[21:18:03]   41| 
+[21:18:03]   42| 
+[21:18:03]   43| 
+[21:18:03]   --- FIN PANTALLA ---
+[21:18:03] 
+=== P9 -> P10 (seleccion fila 1) ===
+[21:18:03]   --- PANTALLA [P9_SELECCION] ---
+[21:18:03]    1| 
+[21:18:03]    2| PQRV005I                          PQR Module                          19/03/26
+[21:18:03]    3| C46415750      PQR: COMPLAINT MONITORING                              16:19:23
+[21:18:03]    4| ? 34670181
+[21:18:03]    5| 1310 LUZ ANGELA GALI                           PQR?      1102498037
+[21:18:03]    6| PQR Government No:
+[21:18:03]    7| 1=View Log    2=Requirement                     4=Escalate  5=View PQR
+[21:18:03]    8| 7=Close      8=View ADJ   9=Set ADJ$   U=Update Type/Service
+[21:18:03]    9| 
+[21:18:03]   10| Sl RZ/Sub-RZ     SRV   TYP/STS   Commitment           Total ADJ$    ?Day
+[21:18:03]   11| Inv?         Phone?         ?Day NoSrv   Stage & Desc
+[21:18:03]   12| 1   SAC NPP      N      G F     Ene 29/26                  0,00    00000
+[21:18:03]   13| 
+[21:18:03]   14| 
+[21:18:03]   15| 
+[21:18:03]   16| 
+[21:18:03]   17| 
+[21:18:03]   18| 
+[21:18:03]   19| 
+[21:18:03]   20| Final
+[21:18:03]   21| 
+[21:18:03]   22| 
+[21:18:03]   23| F15=Fold/Unfold       F5=Refresh             F6=Create     F12=Return
+[21:18:03]   24| 
+[21:18:03]   25| 
+[21:18:03]   26| 
+[21:18:03]   27| 
+[21:18:03]   28| 
+[21:18:03]   29| 
+[21:18:03]   30| 
+[21:18:03]   31| 
+[21:18:03]   32| 
+[21:18:03]   33| 
+[21:18:03]   34| 
+[21:18:03]   35| 
+[21:18:03]   36| 
+[21:18:03]   37| 
+[21:18:03]   38| 
+[21:18:03]   39| 
+[21:18:03]   40| 
+[21:18:03]   41| 
+[21:18:03]   42| 
+[21:18:03]   43| 
+[21:18:03]   --- FIN PANTALLA ---
+[21:18:03]   Enter resp: U U U C(192.168.5.25) C 4 43 80 11 3 0x0 -
+ok
+[21:18:05]   Pantalla tras Enter P9: P10_CALL_MGMT
+[21:18:05]   --- PANTALLA [P10] ---
+[21:18:05]    1| 
+[21:18:05]    2| PQRV002I                    PQR: Call Management             16:19:25 19/03/26
+[21:18:05]    3| PQR?:          1102498037 F FINALIZED      34670181   SAC NPP
+[21:18:05]    4| PQR Government No:
+[21:18:05]    5| C46014955   Ene 29/26   17:13:49  1310 LUZ ANGELA GALINDO LEVA
+[21:18:05]    6| Commitment  Ene 29/26                      3223168626  3223168626
+[21:18:05]    7| W/O             S/C
+[21:18:05]    8| GESTION CLIENTES CRITICOS SE REALIZA COMUNICACION CON  GALINDO, LUZ ANGELA
+[21:18:05]    9| LEVA      SE BRINDA INFORMACION DE SERVICIOS, ACLARACION DE FACTURA, SE
+[21:18:05]   10| 
+[21:18:05]   11| 1=Details
+[21:18:05]   12| User       Date       Time     Stage                      Send To
+[21:18:05]   13| C46014955  Ene 29/26  17:13:49 NO FOLLOW UP REQUIRED      FAGONZALE1
+[21:18:05]   14| 
+[21:18:05]   15| 
+[21:18:05]   16| 
+[21:18:05]   17| 
+[21:18:05]   18| 
+[21:18:05]   19| 
+[21:18:05]   20| 
+[21:18:05]   21| 
+[21:18:05]   22| 
+[21:18:05]   23| F5=Refresh           F6=Create                           F12=Return
+[21:18:05]   24| 
+[21:18:05]   25| 
+[21:18:05]   26| 
+[21:18:05]   27| 
+[21:18:05]   28| 
+[21:18:05]   29| 
+[21:18:05]   30| 
+[21:18:05]   31| 
+[21:18:05]   32| 
+[21:18:05]   33| 
+[21:18:05]   34| 
+[21:18:05]   35| 
+[21:18:05]   36| 
+[21:18:05]   37| 
+[21:18:05]   38| 
+[21:18:05]   39| 
+[21:18:05]   40| 
+[21:18:05]   41| 
+[21:18:05]   42| 
+[21:18:05]   43| 
+[21:18:05]   --- FIN PANTALLA ---
+[21:18:05] 
+=== P10: EXTRACCION TELEFONOS ===
+[21:18:05]   RESULTADO: OK — Telefonos: ['3223168626', '3223168626']
+[21:18:05]   Captura guardada: captura_TEST_TEST_P10_20260319_211805_1.txt
+[21:18:05] 
+=== RECUPERACION -> P4 ===
+[21:18:05]   Pantalla inicial: P10_CALL_MGMT
+[21:18:05]   [1] Pantalla: P10_CALL_MGMT
+[21:18:05]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:07]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:07]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211807_2.txt
+[21:18:07]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:07]   [2] Pantalla: P10_CALL_MGMT
+[21:18:07]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:08]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:08]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211808_3.txt
+[21:18:08]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:08]   [3] Pantalla: P10_CALL_MGMT
+[21:18:08]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:10]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:10]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211810_4.txt
+[21:18:10]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:10]   [4] Pantalla: P10_CALL_MGMT
+[21:18:10]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:11]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:11]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211811_5.txt
+[21:18:11]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:11]   [5] Pantalla: P10_CALL_MGMT
+[21:18:11]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:13]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:13]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211813_6.txt
+[21:18:13]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:13]   [6] Pantalla: P10_CALL_MGMT
+[21:18:13]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:14]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:14]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211814_7.txt
+[21:18:14]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:14]   [7] Pantalla: P10_CALL_MGMT
+[21:18:14]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:16]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:16]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211816_8.txt
+[21:18:16]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:16]   [8] Pantalla: P10_CALL_MGMT
+[21:18:16]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:17]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:17]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211817_9.txt
+[21:18:17]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:17]   [9] Pantalla: P10_CALL_MGMT
+[21:18:17]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:19]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:19]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211819_10.txt
+[21:18:19]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:19]   [10] Pantalla: P10_CALL_MGMT
+[21:18:19]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:20]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:20]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211820_11.txt
+[21:18:20]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:20]   [11] Pantalla: P10_CALL_MGMT
+[21:18:20]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:22]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:22]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211822_12.txt
+[21:18:22]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:22]   [12] Pantalla: P10_CALL_MGMT
+[21:18:22]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:23]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:23]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211823_13.txt
+[21:18:23]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:23]   [13] Pantalla: P10_CALL_MGMT
+[21:18:23]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:25]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:25]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211825_14.txt
+[21:18:25]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:25]   [14] Pantalla: P10_CALL_MGMT
+[21:18:25]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:26]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:26]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211826_15.txt
+[21:18:26]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:26]   [15] Pantalla: P10_CALL_MGMT
+[21:18:26]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:28]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:28]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211828_16.txt
+[21:18:28]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:28]   [16] Pantalla: P10_CALL_MGMT
+[21:18:28]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:29]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:29]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211829_17.txt
+[21:18:29]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:29]   [17] Pantalla: P10_CALL_MGMT
+[21:18:29]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:31]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:31]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211831_18.txt
+[21:18:31]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:31]   [18] Pantalla: P10_CALL_MGMT
+[21:18:31]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:32]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:32]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211832_19.txt
+[21:18:32]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:32]   [19] Pantalla: P10_CALL_MGMT
+[21:18:32]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:34]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:34]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211834_20.txt
+[21:18:34]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:34]   [20] Pantalla: P10_CALL_MGMT
+[21:18:34]   En P10_CALL_MGMT — probando F3 para saltar call stack...
+[21:18:35]   P10_CALL_MGMT +F3 -> P10_CALL_MGMT
+[21:18:35]   Captura guardada: captura_P10_CALL_MGMT_F3_P10_CALL_MGMT_F3_20260319_211835_21.txt
+[21:18:35]   F3 nos llevó a P10_CALL_MGMT (fuera del CLG path)
+[21:18:35]   No se pudo regresar a P4 tras 20 intentos
+[21:18:35]   Captura guardada: captura_MAX_INTENTOS_RECUPERACION_20260319_211835_22.txt
+[21:18:35] Conexion cerrada

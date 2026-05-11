@@ -1,0 +1,51 @@
+======================================================================
+CAPTURA DE PANTALLA - TEST
+Contexto: TEST_P10
+Timestamp: 2026-03-19 21:24:04
+======================================================================
+
+
+PQRV002I                    PQR: Call Management             16:25:24 19/03/26
+PQR?:          1102498037 F FINALIZED      34670181   SAC NPP
+PQR Government No:
+C46014955   Ene 29/26   17:13:49  1310 LUZ ANGELA GALINDO LEVA
+Commitment  Ene 29/26                      3223168626  3223168626
+W/O             S/C
+GESTION CLIENTES CRITICOS SE REALIZA COMUNICACION CON  GALINDO, LUZ ANGELA
+LEVA      SE BRINDA INFORMACION DE SERVICIOS, ACLARACION DE FACTURA, SE
+
+1=Details
+User       Date       Time     Stage                      Send To
+C46014955  Ene 29/26  17:13:49 NO FOLLOW UP REQUIRED      FAGONZALE1
+
+
+
+
+
+
+
+
+
+F5=Refresh           F6=Create                           F12=Return
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+======================================================================

@@ -1,0 +1,51 @@
+======================================================================
+CAPTURA DE PANTALLA - MAX_CLG
+Contexto: CLG_FALLO
+Timestamp: 2026-03-19 23:04:15
+======================================================================
+
+CLG100I        LOG DE LLAMADAS TELEFONICAS (IPQR)
+
+GALINDO, LUZ ANGELA LEVA                      34670181           ACTIVO
+CL 14D 39-87 APT CASA                   VILLAVICENCIO
+Telef:
+
+Razon llamada  :         Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+Sub Razon de llamada :
+
+Notas:
+
+
+
+
+
+
+
+
+F3=Fin  F7=Notas Especia F12=Anterior F13=Log Historia Suscripto
+Campo no puede ser blanco.
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+======================================================================
